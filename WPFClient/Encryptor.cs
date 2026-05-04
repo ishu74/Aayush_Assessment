@@ -11,7 +11,7 @@ namespace WPFClient
 
     public static class Encryptor
     {
-        private const byte Key = 0xAA;
+        private const byte Key = 0xAA; 
 
         public static string Encrypt(string input)
         {
@@ -32,7 +32,7 @@ namespace WPFClient
             }
             catch   
             {
-                return "[DECRYPTION ERROR]";
+                return "decryption error";
             }
         }
     }
