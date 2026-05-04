@@ -30,7 +30,7 @@ namespace TCPServer
             }
             catch
             {
-                return "[DECRYPTION ERROR]";
+                return "DECRYPTION ERROR";
             }
         }
     }
